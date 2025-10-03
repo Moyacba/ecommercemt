@@ -17,7 +17,7 @@ export function useProducts() {
         const data = await productService.getAll();
         
         if (isMounted) {
-          setProducts(data);
+          setProducts(data.products);
         }
       } catch (err) {
         if (isMounted) {

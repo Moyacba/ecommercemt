@@ -11,7 +11,7 @@ interface ProductCardProps {
 
 // --- Componente ProductCard ---
 const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
-  const placeholder = '../../assets/placeholderNoImage.webp';
+  const placeholder = '/placeholderNoImage.webp';
 
   // Determinar qué precios usar
   const displayPrice = product.promoPrice > 0 ? product.promoPrice : product.salePrice;

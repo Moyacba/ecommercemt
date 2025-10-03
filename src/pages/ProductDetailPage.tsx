@@ -10,7 +10,7 @@ import { formatPrice } from '../utils/formatters';
 const ProductDetailPage: React.FC = () => {
   const { addToCart } = useCart();
   const navigate = useNavigate();
-  const placeholder = '../assets/placeholderNoImage.webp';
+  const placeholder = '/placeholderNoImage.webp';
   const { id } = useParams<{ id: string }>();
   const [product, setProduct] = useState<Product | null>(null);
   const [mainImg, setMainImg] = useState<string>('');
@@ -79,7 +79,7 @@ const ProductDetailPage: React.FC = () => {
               type="button"
             >
               <img 
-        src={img || ('../../assets/placeholderNoImage.webp')} alt={product.name + ' miniatura ' + (idx + 1)} className="object-cover w-full h-full" />
+        src={img || '/placeholderNoImage.webp'} alt={product.name + ' miniatura ' + (idx + 1)} className="object-cover w-full h-full" />
             </button>
           ))}
         </div>

@@ -55,8 +55,8 @@ const Navbar: React.FC = () => {
                 <MenuIcon className="h-6 w-6 text-core-primary" />
               </button>
               <Link to="/" className="text-2xl font-bold text-core-primary no-underline">
-                <svg className='h-12 w-32 md:w-40 fill-core-primary'>
-                  <use href="../../assets/logoMT.svg" />
+                <svg className='h-12 w-32 md:w-40 fill-core-primary' viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+                  <use href="/logoMT.svg" />
                 </svg>
               </Link>
             </div>

@@ -13,8 +13,11 @@ const Footer: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
           {/* Columna 1: Logo, Contacto y Descarga */}
           <div className="col-span-1 md:col-span-2 space-y-6">
-            <Link to="/" className="inline-block">
-              <img src="/assets/logoMODOTECNO.png" className='w-40' />
+            <Link to="/" className="h-12 flex">
+              <img src="/LogoModotecno.png" alt="Logo" className="h-full" />
+              {/* <svg className='bg-blue-200 h-full' xmlns="http://www.w3.org/2000/svg">
+                <use href="/logoMT.svg" className='h-10 bg-green-200' />
+              </svg> */}
             </Link>
             <div className="space-y-4">
               <p className="font-semibold">Datos de contacto:</p>
@@ -67,7 +70,7 @@ const Footer: React.FC = () => {
               <span className="absolute bottom-0 left-0 w-1/4 h-0.5 bg-white"></span>
             </h3>
             <ul className="space-y-2">
-            {customerServices.map(srv =>
+              {customerServices.map(srv =>
                 <li key={srv}>
                   <Link
                     to={`/search?q=${encodeURIComponent(srv)}`}

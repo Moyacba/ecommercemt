@@ -82,7 +82,7 @@ export default function OrderConfirmationPage() {
           {/* Header */}
           <div className="flex justify-between items-start mb-4">
             <div className="flex items-center space-x-2">
-              <img src="../../assets/logoModotecnoPrimary.png" alt="Logo ModoTecno" className="w-36" />
+              <img src="/LogoModotecnoPrimary.png" alt="Logo ModoTecno" className="w-36" />
               {/* <span className="font-bold text-lg">ModoTecno</span> */}
             </div>
             <div className="text-right text-xs text-gray-500">

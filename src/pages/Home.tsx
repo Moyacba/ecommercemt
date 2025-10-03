@@ -12,7 +12,7 @@ const Home: React.FC = () => {
       title: 'Haylou X1 Neo',
       subtitle: 'Auriculares True Wireless.',
       offer: 'Una recarga proporciona 5 horas de reproducción.',
-      image: '/assets/haylou.png',
+      image: '/haylou.png',
       link: '',
       className: ''
     },
@@ -20,7 +20,7 @@ const Home: React.FC = () => {
       title: 'Auricular Redragon Scylla H901',
       subtitle: 'Auriculares Gamers.',
       offer: 'Esplendor sonoro y visual',
-      image: '/assets/auricularRedragon.png',
+      image: '/auricularRedragon.png',
       link: '',
       className: 'sm:mb-40 xl:mb-20'
     },
@@ -28,7 +28,7 @@ const Home: React.FC = () => {
       title: 'Redragon Dragonborn K630 ',
       subtitle: 'Teclados Mecanicos.',
       offer: 'Tamaño 60% Poder 100%. switches Redragon Brown',
-      image: '/assets/tecladoRedragon.png',
+      image: '/tecladoRedragon.png',
       link: '',
       className: 'sm:-left-4 sm:mb-40 xl:mb-28'
     }
