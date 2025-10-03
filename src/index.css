@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-core-background text-core-text font-sans text-body;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  h1, .h1 {
+    @apply text-h1 text-core-text;
+  }
+
+  h2, .h2 {
+    @apply text-h2 text-core-text;
+  }
+
+  h3, .h3 {
+    @apply text-h3 text-core-text;
+  }
+
+  p, .body {
+    @apply text-body;
+  }
+
+  small, .caption {
+    @apply text-caption text-gray-600;
+  }
+}
+
+@layer components {
+  .input {
+    @apply w-full px-3 py-2 border border-core-border rounded-md shadow-sm placeholder-gray-400 focus:outline-none focus:ring-1 focus:ring-core-primary focus:border-core-primary;
+  }
+
+  .card {
+    @apply bg-white rounded-lg shadow-md overflow-hidden border border-core-border;
+  }
+}
+
+
